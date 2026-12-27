@@ -8,6 +8,7 @@ import sinon from 'sinon';
  */
 
 const core = {
+  isArray: sinon.spy(value => Array.isArray(value)),
   assertDefined: sinon.spy(),
   assertNotNull: sinon.spy(),
   assertString: sinon.spy(),
