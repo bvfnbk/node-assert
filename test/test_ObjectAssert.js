@@ -88,6 +88,7 @@ describe('ObjectAssert', () => {
 
       // Then
       expect(actual).to.be.instanceof(ObjectAssert);
+      expect(core.isArray.calledWith(['g', 'h', 'i', 'j', 'k', 'l'])).to.be.true;
       expect(core.assertString.calledWith('g')).to.be.true;
       expect(core.assertString.calledWith('h')).to.be.true;
       expect(core.assertString.calledWith('i')).to.be.true;

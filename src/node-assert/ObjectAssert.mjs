@@ -1,5 +1,4 @@
 import {IllegalArgumentError, PropertyError} from './error/index.mjs';
-import {isArray} from './core.mjs';
 
 class ObjectAssert {
   /**
@@ -60,7 +59,7 @@ class ObjectAssert {
       return this.containsAllFromList(args);
     }
     if (arguments.length === 1) {
-      return isArray(properties) ? this.containsAllFromList(properties) : this.hasProperty(properties);
+      return this.core.isArray(properties) ? this.containsAllFromList(properties) : this.hasProperty(properties);
     }
     throw new IllegalArgumentError();
   }
